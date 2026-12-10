@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "debrisbench"
+version = "1.0.0"
+description = "DebrisBench: Evaluating and Improving Robotic Grasping and Sorting of Construction and Demolition Waste"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+authors = [
+    { name = "Jiuyi Xu" },
+    { name = "Meida Chen" },
+    { name = "Yuhai Wang" },
+    { name = "Yang Ye" },
+    { name = "Yangming Shi" },
+]
+dependencies = ["mujoco>=3.3", "numpy>=2", "scipy", "trimesh", "pillow", "torch>=2.5"]
+
+[project.optional-dependencies]
+recognition = ["transformers", "scikit-learn"]                  # material recognition on photographs
+baselines = ["open3d", "opencv-python-headless", "pyyaml"]      # VGN and Contact-GraspNet
+video = ["imageio", "imageio-ffmpeg"]                           # scripts/record_episode.py
+test = ["pytest"]
+
+[project.urls]
+Repository = "https://github.com/jiuyixu25/DebrisBench"
+
+[tool.setuptools.packages.find]
+include = ["debrisbench*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

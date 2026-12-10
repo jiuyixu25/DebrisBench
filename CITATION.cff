@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this code or these scenes, please cite the paper."
+title: "DebrisBench: Evaluating and Improving Robotic Grasping and Sorting of Construction and Demolition Waste"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/jiuyixu25/DebrisBench"
+authors:
+  - given-names: Jiuyi
+    family-names: Xu
+    affiliation: "Colorado School of Mines"
+  - given-names: Meida
+    family-names: Chen
+    affiliation: "USC Institute for Creative Technologies"
+  - given-names: Yuhai
+    family-names: Wang
+    affiliation: "Northeastern University"
+  - given-names: Yang
+    family-names: Ye
+    affiliation: "Northeastern University"
+  - given-names: Yangming
+    family-names: Shi
+    affiliation: "Colorado School of Mines"
+preferred-citation:
+  type: article
+  title: "DebrisBench: Evaluating and Improving Robotic Grasping and Sorting of Construction and Demolition Waste"
+  year: 2026
+  journal: "arXiv preprint"
+  authors:
+    - given-names: Jiuyi
+      family-names: Xu
+    - given-names: Meida
+      family-names: Chen
+    - given-names: Yuhai
+      family-names: Wang
+    - given-names: Yang
+      family-names: Ye
+    - given-names: Yangming
+      family-names: Shi

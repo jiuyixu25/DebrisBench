@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# fetched from their own sources (see README.md)
+third_party/
+data/images/
+
+# written by the scripts
+outputs/
+data/trials/
+data/scenes/train/
+data/scenes/val/
