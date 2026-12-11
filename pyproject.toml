@@ -27,6 +27,7 @@ test = ["pytest"]
 
 [project.urls]
 Repository = "https://github.com/jiuyixu25/DebrisBench"
+Paper = "https://arxiv.org/abs/2612.16100"
 
 [tool.setuptools.packages.find]
 include = ["debrisbench*"]

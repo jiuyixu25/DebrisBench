@@ -8,7 +8,7 @@
 
 <sup>1</sup>Colorado School of Mines &nbsp;&nbsp; <sup>2</sup>USC Institute for Creative Technologies &nbsp;&nbsp; <sup>3</sup>Northeastern University
 
-<a href="#citation"><img src="https://img.shields.io/badge/arXiv-preprint-b31b1b.svg" alt="arXiv preprint"></a>
+<a href="https://arxiv.org/abs/2612.16100"><img src="https://img.shields.io/badge/arXiv-2612.16100-b31b1b.svg" alt="arXiv:2612.16100"></a>
 <img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT">
 <img src="https://img.shields.io/badge/python-3.10%2B-3776ab.svg" alt="Python 3.10+">
 
@@ -296,10 +296,13 @@ data/                                 test scenes and the trained predictor
 
 ```bibtex
 @misc{xu2026debrisbench,
-  title  = {DebrisBench: Evaluating and Improving Robotic Grasping and Sorting of Construction and Demolition Waste},
-  author = {Xu, Jiuyi and Chen, Meida and Wang, Yuhai and Ye, Yang and Shi, Yangming},
-  year   = {2026},
-  note   = {arXiv preprint}
+  title         = {DebrisBench: Evaluating and Improving Robotic Grasping and Sorting of Construction and Demolition Waste},
+  author        = {Xu, Jiuyi and Chen, Meida and Wang, Yuhai and Ye, Yang and Shi, Yangming},
+  year          = {2026},
+  eprint        = {2612.16100},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
+  url           = {https://arxiv.org/abs/2612.16100}
 }
 ```
 
